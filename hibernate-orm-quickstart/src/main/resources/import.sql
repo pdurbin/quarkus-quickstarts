@@ -1,4 +1,9 @@
-INSERT INTO fruit(id, name) VALUES (1, 'Cherry');
-INSERT INTO fruit(id, name) VALUES (2, 'Apple');
-INSERT INTO fruit(id, name) VALUES (3, 'Banana');
-ALTER SEQUENCE fruit_seq RESTART WITH 4;
+-- INSERT INTO fruit(id, name) VALUES (1, 'Cherry');
+-- INSERT INTO fruit(id, name) VALUES (2, 'Apple');
+-- INSERT INTO fruit(id, name) VALUES (3, 'Banana');
+-- ALTER SEQUENCE fruit_seq RESTART WITH 4;
+-- INSERT INTO datasettype(id, name) VALUES (1, 'dataset');
+-- INSERT INTO resourcetype(id, name) VALUES (1, 'dataset');
+-- INSERT INTO dvobject(id, dtype) VALUES (1, 'Dataset');
+-- INSERT INTO dataset(id, datasettype_id) VALUES (1, 1);
+-- INSERT INTO dvobject(id, dtype, datasettype_id) VALUES (1, 'Dataset', 1);
