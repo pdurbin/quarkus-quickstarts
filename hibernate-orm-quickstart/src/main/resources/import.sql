@@ -1,9 +1,22 @@
--- INSERT INTO fruit(id, name) VALUES (1, 'Cherry');
--- INSERT INTO fruit(id, name) VALUES (2, 'Apple');
--- INSERT INTO fruit(id, name) VALUES (3, 'Banana');
--- ALTER SEQUENCE fruit_seq RESTART WITH 4;
--- INSERT INTO datasettype(id, name) VALUES (1, 'dataset');
--- INSERT INTO resourcetype(id, name) VALUES (1, 'dataset');
--- INSERT INTO dvobject(id, dtype) VALUES (1, 'Dataset');
--- INSERT INTO dataset(id, datasettype_id) VALUES (1, 1);
--- INSERT INTO dvobject(id, dtype, datasettype_id) VALUES (1, 'Dataset', 1);
+INSERT INTO person(id, githubUsername) VALUES (DEFAULT, 'pdurbin');
+INSERT INTO person(id, githubUsername) VALUES (DEFAULT, 'qqmyers');
+
+INSERT INTO installation(id, name) VALUES (DEFAULT, 'Harvard Dataverse');
+INSERT INTO installation(id, name) VALUES (DEFAULT, 'QDR');
+INSERT INTO installation(id, name) VALUES (DEFAULT, 'TDL');
+
+INSERT INTO person_installation (person_id, installations_id)
+VALUES (
+  (SELECT id FROM person WHERE githubUsername = 'pdurbin'),
+  (SELECT id FROM installation WHERE name = 'Harvard Dataverse')
+);
+INSERT INTO person_installation (person_id, installations_id)
+VALUES (
+  (SELECT id FROM person WHERE githubUsername = 'qqmyers'),
+  (SELECT id FROM installation WHERE name = 'QDR')
+);
+INSERT INTO person_installation (person_id, installations_id)
+VALUES (
+  (SELECT id FROM person WHERE githubUsername = 'qqmyers'),
+  (SELECT id FROM installation WHERE name = 'TDL')
+);

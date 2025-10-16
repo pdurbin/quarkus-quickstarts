@@ -6,10 +6,10 @@ import jakarta.persistence.Index;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.NotBlank;
 
-@Entity
-@Table(indexes = {
-        @Index(columnList = "name")
-})
+// @Entity
+// @Table(indexes = {
+//         @Index(columnList = "name")
+// })
 public class Dataverse extends DvObjectContainer {
 
     @NotBlank(message = "Name cannot be blank")

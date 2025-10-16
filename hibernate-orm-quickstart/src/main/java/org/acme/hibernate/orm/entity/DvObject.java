@@ -10,13 +10,13 @@ import jakarta.persistence.InheritanceType;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 
-@Entity
+// @Entity
 // Inheritance strategy "JOINED" will create 4 db tables -
 // the top-level dvobject, with the common columns, and the 3 child classes -
 // dataverse, dataset and datafile. The ids from the main table will be reused
 // in the child tables. (i.e., the id sequences will be "sparse" in the 3
 // child tables). Tested, appears to be working properly. -- L.A. Nov. 4 2014
-@Inheritance(strategy = InheritanceType.JOINED)
+// @Inheritance(strategy = InheritanceType.JOINED)
 // @Table(indexes = {@Index(columnList="dtype")
 // , @Index(columnList="owner_id")
 // , @Index(columnList="creator_id")
